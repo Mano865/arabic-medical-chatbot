@@ -1,0 +1,11 @@
+# Direct notebook dependencies. Resolve in a fresh environment and record working versions.
+jupyterlab
+torch
+transformers>=4.46,<5
+datasets
+accelerate
+sentencepiece
+pandas
+scikit-learn
+numpy
+openpyxl
